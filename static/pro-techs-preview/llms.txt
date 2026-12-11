@@ -1,0 +1,35 @@
+# Pro Techs Services — Property Intelligence & Operations
+
+> Unlinked concept preview. Proposed technology-enabled exterior property operations for commercial properties in Nassau and Suffolk Counties, New York. Not a live service offer.
+
+## Services
+- Property intelligence: Create a repeatable visual baseline of large sites, with mapped asset locations and dated evidence.
+- Environmental & drainage: Screen retention basins, ponding, drainage routes and erosion; route confirmed issues to maintenance.
+- Landscape intelligence: Screen turf and canopy changes with RGB and optional multispectral imaging; prioritize field diagnosis.
+- Infrastructure intelligence: Document visible roof, pavement, gutter and exterior anomalies for qualified specialist evaluation.
+- Integrated pest management: Connect potential pest habitats to field sampling, authorized ground treatment and follow-up.
+- Connected field services: Coordinate approved maintenance scope, qualified contractors, evidence of completion and recurring monitoring.
+
+## Technology
+RGB mapping, optional thermal and multispectral screening, proposed proprietary GIS and AI-assisted change detection, asset history, work orders and verification. Specialized sensors are proposed and not validated. All example imagery is synthetic, not measured or co-registered. Field verification is required. No traditional leasing/rent collection or regulated professional assessments are offered through this preview. Pest control is subject to registration, certification, label and site requirements. Aerial pesticide application is not offered.
+
+## Intended customers
+HOAs, multifamily developments, commercial campuses, country clubs, estates and multi-site property portfolios.
+
+## Resources
+- [Service and interactive platform](index.html)
+- [Example report](sample-report.html)
+- [Structured example findings](sample-report.json)
+
+## Configurable property intelligence
+The prototype demonstrates client-specific schemas, metrics, inspection categories, visible columns, custom text fields and values, saved views, CSV/JSON exports and printable reports. All four clients are fictional examples. Preferences are stored locally in the browser; authentication, backend tenant isolation, live data ingestion and production geospatial layer rendering are not implemented.
+- [Interactive client workspace demonstration](workspace.html)
+
+## Agentic property operations (prototype)
+The client workspace includes a deterministic agent simulator that proposes a field-inspection or specialist-referral task from a selected finding or the highest-priority eligible visible record. Users can approve or reject, add notes, and export a client-specific local decision history. Approved tasks are demo work orders only; no external action or actual AI model is connected. Proposed production functionality requires authenticated tenant isolation, policy and role checks, human approval for interventions, idempotency and auditable integrations.
+- [Agent demo](workspace.html#agent)
+
+## Agent modules and integration roadmap
+Pest intelligence is the first commercial application. Environmental, landscape, infrastructure, maintenance, budget, reporting and portfolio agents are proposed extensions. The demonstration supports client-specific priority thresholds and an authorization mode: human review (default) or a manually triggered internal-task policy. It creates local inspection/referral work orders and records authorization provenance. No connected model, background automation, treatment, spending, dispatch or production API/MCP endpoint is implemented. Future authenticated APIs and MCP tools may expose scoped property records and authorized work-order proposals, subject to validated client permissions and approval boundaries.
+- [Agent catalog and execution trace](index.html#agent-intelligence)
+- [Configure a sample client policy](workspace.html#agent)

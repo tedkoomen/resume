@@ -1,0 +1,104 @@
+{
+  "illustrative": true,
+  "service": "Property Intelligence & Operations",
+  "property": "Synthetic campus example (not actual school imagery or survey)",
+  "summary": {
+    "screeningFindings": 7,
+    "highPriority": 2,
+    "confirmedIssues": 0
+  },
+  "findings": [
+    {
+      "id": "M1",
+      "title": "Retention basin",
+      "category": "Environmental",
+      "priority": "High",
+      "status": "Screening",
+      "extent": "0.38 ac (example)",
+      "image": "assets/M1.jpg",
+      "observation": "Visible standing water and vegetation suggest a potential mosquito habitat and a drainage maintenance opportunity.",
+      "nextAction": "Verify water persistence and sample larvae; assess source reduction and authorized treatment if needed.",
+      "assignedRole": "Pest technician / facilities",
+      "verification": "Repeat larval sampling and document water extent."
+    },
+    {
+      "id": "M2",
+      "title": "Low-lying field",
+      "category": "Drainage",
+      "priority": "High",
+      "status": "Screening",
+      "extent": "0.11 ac (example)",
+      "image": "assets/M2.jpg",
+      "observation": "Possible water accumulation after rainfall.",
+      "nextAction": "Check grading, water persistence and drainage; refer for remediation if appropriate.",
+      "assignedRole": "Facilities / drainage specialist",
+      "verification": "Revisit after comparable rainfall."
+    },
+    {
+      "id": "T1",
+      "title": "Wooded perimeter",
+      "category": "Pest / landscape",
+      "priority": "Medium",
+      "status": "Screening",
+      "extent": "860 ft (example)",
+      "image": "assets/T1.jpg",
+      "observation": "Dense brush next to managed outdoor space may increase tick exposure.",
+      "nextAction": "Sample ticks; assess brush management and authorized treatment.",
+      "assignedRole": "Grounds / pest technician",
+      "verification": "Repeat sampling and inspect managed edge."
+    },
+    {
+      "id": "V1",
+      "title": "Tree canopy cluster",
+      "category": "Landscape",
+      "priority": "Medium",
+      "status": "Screening",
+      "extent": "0.62 ac (example)",
+      "image": "assets/V1.jpg",
+      "observation": "Candidate host vegetation requires species confirmation.",
+      "nextAction": "Identify trees and inspect for insects; refer to an arborist as needed.",
+      "assignedRole": "Arborist / pest technician",
+      "verification": "Track confirmed trees and condition."
+    },
+    {
+      "id": "D1",
+      "title": "Stormwater inlet",
+      "category": "Infrastructure",
+      "priority": "Medium",
+      "status": "Screening",
+      "extent": "1 asset (example)",
+      "image": "assets/D1.jpg",
+      "observation": "Possible ponding or debris near an inlet.",
+      "nextAction": "Inspect inlet and refer drainage maintenance where justified.",
+      "assignedRole": "Facilities",
+      "verification": "Document clearance and follow-up drainage."
+    },
+    {
+      "id": "TH1",
+      "title": "Temperature anomaly",
+      "category": "Thermal",
+      "priority": "Medium",
+      "status": "Screening",
+      "extent": "Not measured",
+      "image": "assets/thermal.jpg",
+      "observation": "Simulated relative surface-temperature contrast; shade, material and moisture may contribute.",
+      "nextAction": "Inspect surface and drainage conditions; obtain qualified thermographic assessment if appropriate.",
+      "assignedRole": "Facilities / qualified specialist",
+      "verification": "Compare under similar environmental conditions."
+    },
+    {
+      "id": "MS1",
+      "title": "Vegetation anomaly",
+      "category": "Multispectral",
+      "priority": "Medium",
+      "status": "Screening",
+      "extent": "Not measured",
+      "image": "assets/multispectral.jpg",
+      "observation": "Simulated lower vegetation response, not calculated NDVI or an insect diagnosis.",
+      "nextAction": "Ground-sample turf and check soil, irrigation, disease and pests.",
+      "assignedRole": "Grounds / turf specialist",
+      "verification": "Compare calibrated imagery and field results."
+    }
+  ],
+  "limitations": "Synthetic, unmeasured imagery; no actual defects, georeferencing or confirmed infestations. Proposed services subject to validation."
+}
