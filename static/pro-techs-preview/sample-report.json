@@ -1,81 +1,67 @@
 {
   "illustrative": true,
-  "property": "Example Country Club",
-  "acreage": 150,
-  "date": "2027-06-18",
+  "property": "Synthetic school-campus demonstration inspired by Laurel Avenue School request; not actual imagery or survey",
   "findings": [
     {
       "id": "M1",
-      "layer": "water",
-      "title": "North retention basin",
-      "area": "0.38 ac visible water",
+      "title": "Retention area",
       "priority": "High",
-      "status": "Field-confirmed larvae",
-      "observation": "Persistent shallow margins next to the event lawn; water remained on two visits.",
-      "action": "Assess drainage and source reduction; qualified technician evaluates label-authorized larval control where permitted.",
-      "owner": "Pest technician + facilities",
-      "follow": "Repeat larval sampling; record water persistence."
+      "extent": "0.38 acres (example)",
+      "evidence": "Standing water and emergent vegetation.",
+      "meaning": "Possible mosquito source beyond the usual treatment route.",
+      "action": "Sample larvae; assess source reduction and permitted larval control if warranted.",
+      "followup": "Repeat larval sampling.",
+      "status": "unverified",
+      "image": "assets/M1.jpg"
     },
     {
       "id": "M2",
-      "layer": "water",
-      "title": "East maintenance swale",
-      "area": "0.11 ac potential water",
+      "title": "Low-lying field edge",
       "priority": "High",
-      "status": "Inspection required",
-      "observation": "New shallow pooling after rain, behind maintenance access road.",
-      "action": "Ground-check for larvae and blocked drainage; clear obstruction if appropriate.",
-      "owner": "Facilities + pest technician",
-      "follow": "Check after next rainfall."
+      "extent": "0.11 acres (example)",
+      "evidence": "Pooling and wet vegetation.",
+      "meaning": "Repeated water accumulation following rain may create mosquito habitat.",
+      "action": "Inspect water, sample larvae and investigate drainage.",
+      "followup": "Revisit after rain.",
+      "status": "unverified",
+      "image": "assets/M2.jpg"
     },
     {
       "id": "T1",
-      "layer": "tick",
-      "title": "West walking-trail edge",
-      "area": "860 ft priority edge",
-      "priority": "High",
-      "status": "Habitat only",
-      "observation": "Brush and woodland meet a frequently used walking trail.",
-      "action": "Sample for ticks along representative edge; consider vegetation management and targeted licensed treatment if justified.",
-      "owner": "Pest technician + grounds",
-      "follow": "Repeat comparable tick sampling."
-    },
-    {
-      "id": "I1",
-      "layer": "tree",
-      "title": "East boundary host trees",
-      "area": "0.62 ac screening zone",
+      "title": "Wooded perimeter",
       "priority": "Medium",
-      "status": "Host ID pending",
-      "observation": "Cluster of candidate host trees along a property entrance; species and pest presence not confirmed.",
-      "action": "Identify trees on foot, inspect for spotted lanternfly; coordinate appropriate management if confirmed.",
-      "owner": "Pest technician / arborist",
-      "follow": "Track confirmed trees and repeat inspection."
+      "extent": "860 linear feet (example)",
+      "evidence": "Dense vegetation adjacent to maintained space.",
+      "meaning": "Potential tick habitat; actual presence is unconfirmed.",
+      "action": "Ground sample and assess vegetation management and authorized treatment if indicated.",
+      "followup": "Repeat comparable tick sampling.",
+      "status": "unverified",
+      "image": "assets/T1.jpg"
     },
     {
       "id": "V1",
-      "layer": "turf",
-      "title": "Fairway 6 stress patch",
-      "area": "0.24 ac anomaly",
+      "title": "Candidate host trees",
       "priority": "Medium",
-      "status": "Cause undetermined",
-      "observation": "Irregular discolored turf patch compared with prior imagery.",
-      "action": "Sample for grubs or other turf pests; check irrigation, disease and soil before treatment.",
-      "owner": "Superintendent / turf specialist",
-      "follow": "Compare turf recovery and sampling results."
+      "extent": "0.62 acres (example)",
+      "evidence": "Tree canopy cluster flagged for species identification.",
+      "meaning": "Potential invasive-insect host vegetation.",
+      "action": "Identify species and inspect for insects; coordinate qualified management.",
+      "followup": "Track verified trees and activity.",
+      "status": "unverified",
+      "image": "assets/V1.jpg"
     },
     {
       "id": "D1",
-      "layer": "drain",
-      "title": "South cart-path culvert",
-      "area": "1 drainage asset",
+      "title": "Parking area inlet",
       "priority": "Medium",
-      "status": "Facilities referral",
-      "observation": "Pooled water visible upstream of a culvert near the cart path.",
-      "action": "Inspect for blockage or grading issues; refer drainage repair rather than assuming pesticide treatment.",
-      "owner": "Facilities",
-      "follow": "Document clearance and check after rain."
+      "extent": "1 drainage asset (example)",
+      "evidence": "Possible pooling and debris near a stormwater inlet.",
+      "meaning": "Drainage issues may sustain standing water.",
+      "action": "Refer for facilities inspection and repair if appropriate.",
+      "followup": "Check drainage after rainfall.",
+      "status": "unverified",
+      "image": "assets/D1.jpg"
     }
   ],
-  "limitations": "All findings, dimensions and field results are fictional; schematic not survey-grade. Aerial anomalies do not establish infestation."
+  "limitations": "Synthetic examples; no confirmed infestations; independently generated detail views, not measured orthomosaic crops."
 }
