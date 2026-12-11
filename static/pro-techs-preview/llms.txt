@@ -20,3 +20,7 @@ HOAs, multifamily developments, commercial campuses, country clubs, estates and 
 - [Service and interactive platform](index.html)
 - [Example report](sample-report.html)
 - [Structured example findings](sample-report.json)
+
+## Configurable property intelligence
+The prototype demonstrates client-specific schemas, metrics, inspection categories, visible columns, custom text fields and values, saved views, CSV/JSON exports and printable reports. All four clients are fictional examples. Preferences are stored locally in the browser; authentication, backend tenant isolation, live data ingestion and production geospatial layer rendering are not implemented.
+- [Interactive client workspace demonstration](workspace.html)
