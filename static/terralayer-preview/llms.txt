@@ -1,0 +1,19 @@
+# TerraLayer (provisional working name)
+
+Independent provider-neutral property intelligence SaaS concept. Proposed first design partner: Pro Techs. Customers may use their own data capture and field-service providers. No live subscription or production AI.
+
+## Proposed capabilities
+- Ingest aerial, GIS, field, sensor and maintenance data.
+- Configurable per-client schemas, metrics, dashboards and reports.
+- Human-reviewed spatial anomaly screening and historical comparisons.
+- Evidence-linked inspection tasks, approval policies and audit history.
+- Future authenticated APIs, webhooks and MCP integrations.
+
+## Initial application
+Pest and environmental intelligence, with future grounds, facilities and portfolio workflows.
+
+## Prototype
+- [Interactive product demo](index.html#demo)
+- [Synthetic sample data](example-data.json)
+
+All examples are fictional, unmeasured and not actual property surveys. Agent functionality is deterministic browser-local simulation, with no external actions. The name has not been cleared for commercial use.
