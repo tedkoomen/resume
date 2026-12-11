@@ -24,3 +24,9 @@
 - [Structured fictional findings, evidence status, actions and follow-up](sample-report.json)
 
 No real client data. Not indexed; not access-controlled.
+
+## Proposed multi-sensor capabilities
+- RGB photogrammetry for visible site conditions and mapping.
+- Thermal infrared for relative surface-temperature anomalies that may guide moisture or drainage investigation; not a direct moisture or insect measurement.
+- Calibrated multispectral reflectance for vegetation indices such as NDVI and NDRE to prioritize turf or canopy inspection. Vegetation stress does not identify its cause.
+- Example TH1 and MS1 annotated aerial images are synthetic, not calibrated, measured or co-registered survey data. No actual school imagery or pest detections are represented. Additional sensors are proposed capabilities subject to validation.
