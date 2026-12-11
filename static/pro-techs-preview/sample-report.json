@@ -1,85 +1,104 @@
 {
   "illustrative": true,
-  "property": "Synthetic school-campus demonstration inspired by Laurel Avenue School request; not actual imagery or survey",
+  "service": "Property Intelligence & Operations",
+  "property": "Synthetic campus example (not actual school imagery or survey)",
+  "summary": {
+    "screeningFindings": 7,
+    "highPriority": 2,
+    "confirmedIssues": 0
+  },
   "findings": [
     {
       "id": "M1",
-      "title": "Retention area",
+      "title": "Retention basin",
+      "category": "Environmental",
       "priority": "High",
-      "extent": "0.38 acres (example)",
-      "evidence": "Standing water and emergent vegetation.",
-      "meaning": "Possible mosquito source beyond the usual treatment route.",
-      "action": "Sample larvae; assess source reduction and permitted larval control if warranted.",
-      "followup": "Repeat larval sampling.",
-      "status": "unverified",
-      "image": "assets/M1.jpg"
+      "status": "Screening",
+      "extent": "0.38 ac (example)",
+      "image": "assets/M1.jpg",
+      "observation": "Visible standing water and vegetation suggest a potential mosquito habitat and a drainage maintenance opportunity.",
+      "nextAction": "Verify water persistence and sample larvae; assess source reduction and authorized treatment if needed.",
+      "assignedRole": "Pest technician / facilities",
+      "verification": "Repeat larval sampling and document water extent."
     },
     {
       "id": "M2",
-      "title": "Low-lying field edge",
+      "title": "Low-lying field",
+      "category": "Drainage",
       "priority": "High",
-      "extent": "0.11 acres (example)",
-      "evidence": "Pooling and wet vegetation.",
-      "meaning": "Repeated water accumulation following rain may create mosquito habitat.",
-      "action": "Inspect water, sample larvae and investigate drainage.",
-      "followup": "Revisit after rain.",
-      "status": "unverified",
-      "image": "assets/M2.jpg"
+      "status": "Screening",
+      "extent": "0.11 ac (example)",
+      "image": "assets/M2.jpg",
+      "observation": "Possible water accumulation after rainfall.",
+      "nextAction": "Check grading, water persistence and drainage; refer for remediation if appropriate.",
+      "assignedRole": "Facilities / drainage specialist",
+      "verification": "Revisit after comparable rainfall."
     },
     {
       "id": "T1",
       "title": "Wooded perimeter",
+      "category": "Pest / landscape",
       "priority": "Medium",
-      "extent": "860 linear feet (example)",
-      "evidence": "Dense vegetation adjacent to maintained space.",
-      "meaning": "Potential tick habitat; actual presence is unconfirmed.",
-      "action": "Ground sample and assess vegetation management and authorized treatment if indicated.",
-      "followup": "Repeat comparable tick sampling.",
-      "status": "unverified",
-      "image": "assets/T1.jpg"
+      "status": "Screening",
+      "extent": "860 ft (example)",
+      "image": "assets/T1.jpg",
+      "observation": "Dense brush next to managed outdoor space may increase tick exposure.",
+      "nextAction": "Sample ticks; assess brush management and authorized treatment.",
+      "assignedRole": "Grounds / pest technician",
+      "verification": "Repeat sampling and inspect managed edge."
     },
     {
       "id": "V1",
-      "title": "Candidate host trees",
+      "title": "Tree canopy cluster",
+      "category": "Landscape",
       "priority": "Medium",
-      "extent": "0.62 acres (example)",
-      "evidence": "Tree canopy cluster flagged for species identification.",
-      "meaning": "Potential invasive-insect host vegetation.",
-      "action": "Identify species and inspect for insects; coordinate qualified management.",
-      "followup": "Track verified trees and activity.",
-      "status": "unverified",
-      "image": "assets/V1.jpg"
+      "status": "Screening",
+      "extent": "0.62 ac (example)",
+      "image": "assets/V1.jpg",
+      "observation": "Candidate host vegetation requires species confirmation.",
+      "nextAction": "Identify trees and inspect for insects; refer to an arborist as needed.",
+      "assignedRole": "Arborist / pest technician",
+      "verification": "Track confirmed trees and condition."
     },
     {
       "id": "D1",
-      "title": "Parking area inlet",
+      "title": "Stormwater inlet",
+      "category": "Infrastructure",
       "priority": "Medium",
-      "extent": "1 drainage asset (example)",
-      "evidence": "Possible pooling and debris near a stormwater inlet.",
-      "meaning": "Drainage issues may sustain standing water.",
-      "action": "Refer for facilities inspection and repair if appropriate.",
-      "followup": "Check drainage after rainfall.",
-      "status": "unverified",
-      "image": "assets/D1.jpg"
-    }
-  ],
-  "limitations": "Synthetic examples; no confirmed infestations; independently generated detail views, not measured orthomosaic crops.",
-  "sensor_examples": [
+      "status": "Screening",
+      "extent": "1 asset (example)",
+      "image": "assets/D1.jpg",
+      "observation": "Possible ponding or debris near an inlet.",
+      "nextAction": "Inspect inlet and refer drainage maintenance where justified.",
+      "assignedRole": "Facilities",
+      "verification": "Document clearance and follow-up drainage."
+    },
     {
       "id": "TH1",
-      "sensor": "thermal infrared",
+      "title": "Temperature anomaly",
+      "category": "Thermal",
+      "priority": "Medium",
+      "status": "Screening",
+      "extent": "Not measured",
       "image": "assets/thermal.jpg",
-      "finding": "Relative surface-temperature contrast",
-      "action": "Inspect surface conditions, moisture, shade and drainage",
-      "status": "Synthetic illustration; not measured"
+      "observation": "Simulated relative surface-temperature contrast; shade, material and moisture may contribute.",
+      "nextAction": "Inspect surface and drainage conditions; obtain qualified thermographic assessment if appropriate.",
+      "assignedRole": "Facilities / qualified specialist",
+      "verification": "Compare under similar environmental conditions."
     },
     {
       "id": "MS1",
-      "sensor": "multispectral",
+      "title": "Vegetation anomaly",
+      "category": "Multispectral",
+      "priority": "Medium",
+      "status": "Screening",
+      "extent": "Not measured",
       "image": "assets/multispectral.jpg",
-      "finding": "Vegetation stress candidate",
-      "action": "Inspect turf, irrigation, disease, soil and possible pest activity",
-      "status": "Synthetic illustration; no calculated vegetation index"
+      "observation": "Simulated lower vegetation response, not calculated NDVI or an insect diagnosis.",
+      "nextAction": "Ground-sample turf and check soil, irrigation, disease and pests.",
+      "assignedRole": "Grounds / turf specialist",
+      "verification": "Compare calibrated imagery and field results."
     }
-  ]
+  ],
+  "limitations": "Synthetic, unmeasured imagery; no actual defects, georeferencing or confirmed infestations. Proposed services subject to validation."
 }
