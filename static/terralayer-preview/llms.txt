@@ -17,3 +17,7 @@ Pest and environmental intelligence, with future grounds, facilities and portfol
 - [Synthetic sample data](example-data.json)
 
 All examples are fictional, unmeasured and not actual property surveys. Agent functionality is deterministic browser-local simulation, with no external actions. The name has not been cleared for commercial use.
+
+## Investor overview
+- [Investor concept](investors.html)
+Proposed database-per-customer architecture (Turso candidate), independently scoped object/search storage, tenant-authorized agent execution, partner-branded distribution and license/usage economics. No production isolation, contracted revenue, fundraising terms or independent demand validation asserted.
