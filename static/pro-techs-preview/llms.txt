@@ -1,17 +1,26 @@
 # Pro Techs Services — Property Pest Intelligence
 
-Prototype, not a live service offer. Intended service area: Nassau and Suffolk Counties, New York.
+> Hidden service concept preview, not a live service offer. Intended service area: Nassau and Suffolk Counties, New York. All sample report observations, measurements and field results are fictional.
 
-## Services
-- Aerial screening for mosquito habitats, tick habitat, invasive insect host plants, turf and canopy anomalies.
-- Ground verification and pest-specific management recommendations.
-- Authorized ground treatment and follow-up monitoring, subject to licensing and scope.
-- Proposed proprietary GIS and AI-assisted analysis are in development.
-- Aerial pesticide dispensing is not currently offered.
+## Customer problems
+- Recurring mosquito complaints whose sources may be outside conventional service routes.
+- Potential tick exposure near trails, lawns and woodland boundaries.
+- Suspected invasive insects and tree decline.
+- Abnormal turf conditions that require diagnosis before treatment.
+- Drainage and standing water problems requiring facilities coordination.
+
+## Capabilities and limitations
+- RGB aerial screening and GIS mapping of visible water, vegetation anomalies, possible host plants, woodland interfaces and drainage features.
+- Site-specific prioritization and ground verification, including appropriate sampling by qualified personnel.
+- Integrated pest management: source reduction, habitat modification, authorized ground treatments or specialist referrals, subject to certifications and product labels.
+- Repeat inspections, work orders, responsible parties and follow-up outcomes.
+- Proposed proprietary GIS software and AI-assisted imagery analysis are under development, not validated diagnostic tools.
+- Drones do not reliably identify individual ticks, mosquito larvae or the cause of plant stress. Canopy, image resolution and flight restrictions can limit coverage.
+- Aerial pesticide dispensing is not currently offered through this prototype.
 
 ## Resources
-- [Service overview](index.html)
-- [Illustrative customer report](sample-report.html)
-- [Structured sample findings](sample-report.json)
+- [Service overview and capabilities](index.html)
+- [Illustrative customer assessment](sample-report.html)
+- [Structured fictional findings, evidence status, actions and follow-up](sample-report.json)
 
-All sample findings are fictional. Aerial observations are not confirmed infestations. This prototype is intentionally not indexed.
+No real client data. Not indexed; not access-controlled.
