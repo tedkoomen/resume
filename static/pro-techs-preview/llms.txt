@@ -1,32 +1,22 @@
-# Pro Techs Services — Property Pest Intelligence
+# Pro Techs Services — Property Intelligence & Operations
 
-> Hidden service concept preview, not a live service offer. Intended service area: Nassau and Suffolk Counties, New York. All sample report observations, measurements and field results are fictional.
+> Unlinked concept preview. Proposed technology-enabled exterior property operations for commercial properties in Nassau and Suffolk Counties, New York. Not a live service offer.
 
-## Customer problems
-- Recurring mosquito complaints whose sources may be outside conventional service routes.
-- Potential tick exposure near trails, lawns and woodland boundaries.
-- Suspected invasive insects and tree decline.
-- Abnormal turf conditions that require diagnosis before treatment.
-- Drainage and standing water problems requiring facilities coordination.
+## Services
+- Property intelligence: Create a repeatable visual baseline of large sites, with mapped asset locations and dated evidence.
+- Environmental & drainage: Screen retention basins, ponding, drainage routes and erosion; route confirmed issues to maintenance.
+- Landscape intelligence: Screen turf and canopy changes with RGB and optional multispectral imaging; prioritize field diagnosis.
+- Infrastructure intelligence: Document visible roof, pavement, gutter and exterior anomalies for qualified specialist evaluation.
+- Integrated pest management: Connect potential pest habitats to field sampling, authorized ground treatment and follow-up.
+- Connected field services: Coordinate approved maintenance scope, qualified contractors, evidence of completion and recurring monitoring.
 
-## Capabilities and limitations
-- RGB aerial screening and GIS mapping of visible water, vegetation anomalies, possible host plants, woodland interfaces and drainage features.
-- Site-specific prioritization and ground verification, including appropriate sampling by qualified personnel.
-- Integrated pest management: source reduction, habitat modification, authorized ground treatments or specialist referrals, subject to certifications and product labels.
-- Repeat inspections, work orders, responsible parties and follow-up outcomes.
-- Proposed proprietary GIS software and AI-assisted imagery analysis are under development, not validated diagnostic tools.
-- Drones do not reliably identify individual ticks, mosquito larvae or the cause of plant stress. Canopy, image resolution and flight restrictions can limit coverage.
-- Aerial pesticide dispensing is not currently offered through this prototype.
+## Technology
+RGB mapping, optional thermal and multispectral screening, proposed proprietary GIS and AI-assisted change detection, asset history, work orders and verification. Specialized sensors are proposed and not validated. All example imagery is synthetic, not measured or co-registered. Field verification is required. No traditional leasing/rent collection or regulated professional assessments are offered through this preview. Pest control is subject to registration, certification, label and site requirements. Aerial pesticide application is not offered.
+
+## Intended customers
+HOAs, multifamily developments, commercial campuses, country clubs, estates and multi-site property portfolios.
 
 ## Resources
-- [Service overview and capabilities](index.html)
-- [Illustrative customer assessment](sample-report.html)
-- [Structured fictional findings, evidence status, actions and follow-up](sample-report.json)
-
-No real client data. Not indexed; not access-controlled.
-
-## Proposed multi-sensor capabilities
-- RGB photogrammetry for visible site conditions and mapping.
-- Thermal infrared for relative surface-temperature anomalies that may guide moisture or drainage investigation; not a direct moisture or insect measurement.
-- Calibrated multispectral reflectance for vegetation indices such as NDVI and NDRE to prioritize turf or canopy inspection. Vegetation stress does not identify its cause.
-- Example TH1 and MS1 annotated aerial images are synthetic, not calibrated, measured or co-registered survey data. No actual school imagery or pest detections are represented. Additional sensors are proposed capabilities subject to validation.
+- [Service and interactive platform](index.html)
+- [Example report](sample-report.html)
+- [Structured example findings](sample-report.json)
