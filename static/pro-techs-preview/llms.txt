@@ -24,3 +24,7 @@ HOAs, multifamily developments, commercial campuses, country clubs, estates and 
 ## Configurable property intelligence
 The prototype demonstrates client-specific schemas, metrics, inspection categories, visible columns, custom text fields and values, saved views, CSV/JSON exports and printable reports. All four clients are fictional examples. Preferences are stored locally in the browser; authentication, backend tenant isolation, live data ingestion and production geospatial layer rendering are not implemented.
 - [Interactive client workspace demonstration](workspace.html)
+
+## Agentic property operations (prototype)
+The client workspace includes a deterministic agent simulator that proposes a field-inspection or specialist-referral task from a selected finding or the highest-priority eligible visible record. Users can approve or reject, add notes, and export a client-specific local decision history. Approved tasks are demo work orders only; no external action or actual AI model is connected. Proposed production functionality requires authenticated tenant isolation, policy and role checks, human approval for interventions, idempotency and auditable integrations.
+- [Agent demo](workspace.html#agent)
