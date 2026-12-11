@@ -5,7 +5,10 @@ Concept-stage data and AI automation platform for field-service businesses. Conn
 - [Homepage](index.html)
 - [Investor overview](investors.html)
 - [Industry applications](business.html)
-Pest control, construction, facilities, landscaping and inspection services use independent fictional static datasets and in-memory workflow state. No API keys, model calls, live data, actual email, accounting, payments or production isolation. Photo-realistic synthetic assets and illustrative markers are not real observations. Termite sample stations have no real station photographs.
+Pest control, construction, maintenance, landscaping and inspection services use fictional datasets and browser-local sample workflow state. Northfield Facilities is the separate property operator view. No API keys, model calls, live data, actual email, accounting, payments or production isolation. Photo-realistic synthetic assets and illustrative markers are not real observations. Termite sample stations have no real station photographs.
 
 ## Experimental prototype
 [Advanced dashboard](dashboard.html) includes optional unverified browser vision and server-side model integrations, local storage and other experimental workflows. These are separate from the static demo. No production security or external action asserted.
+
+## Connected property operations
+[Facilities command center](property.html) aggregates all five contractor service lines for fictional Riverside Commerce Center. Scoped sample grants expose completed service records, evidence and provider-approved invoices; operator expense approvals are separate. Two additional properties are static monitoring examples. Browser-local exchange is not real security, external billing or an integration.
