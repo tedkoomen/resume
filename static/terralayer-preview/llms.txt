@@ -1,5 +1,5 @@
 # TerraLayer
-Concept-stage data and AI automation platform for field-service businesses. Connect customer, contract, asset and field evidence to service workflows, finance and reporting. White-label applications on a shared platform.
+Concept-stage AI-native asset and operations management platform for small and midsized businesses in the physical service economy. Positioning: From physical assets to intelligent action. Register assets and service obligations, observe condition, assess evidence, coordinate a response, execute field work and update asset history and business records. Initial product: field servicing. Expansion: facilities management, sensor monitoring and contractor coordination. The four pillars are asset intelligence, continuous monitoring, operational automation and configurable applications. Proposed platform foundation: versioned business ontology, tenant-specific RAG, governed actions and workflows, and isolated data.
 
 ## Static investor demo
 - [Homepage](index.html)
@@ -18,3 +18,6 @@ Pest control, construction, maintenance, landscaping and inspection services use
 
 ## Dispatch and technician appointment demo
 [field-service.html](field-service.html): per-provider fictional three-appointment schedules, technician assignment, date/time editing and conflict checks, technician mobile list, recent visit summaries, appointment notes, compressed test photo capture, termite station results and two photo slots per station, scripted summary and explicit completion. Riverside primary appointment updates provider invoice preparation and authorized property service record; other appointments remain provider-local. Actual test images stay in provider local storage and are not transmitted. No live AI, authentication, production privacy or billing.
+
+## Agent operations
+[Agent Operations](agents.html) illustrates field submission review, sensor anomalies, cross-contractor coordination, billing exceptions and dispatch recommendations. Static scripted examples, not live autonomous execution. Manufacturing and fleet examples are potential extensions only.
