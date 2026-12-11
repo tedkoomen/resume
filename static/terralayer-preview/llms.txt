@@ -12,3 +12,6 @@ Pest control, construction, maintenance, landscaping and inspection services use
 
 ## Connected property operations
 [Facilities command center](property.html) aggregates all five contractor service lines for fictional Riverside Commerce Center. Scoped sample grants expose completed service records, evidence and provider-approved invoices; operator expense approvals are separate. Two additional properties are static monitoring examples. Browser-local exchange is not real security, external billing or an integration.
+
+## AI Application Studio
+[Prompt-to-view demo](application-studio.html) uses deterministic keyword/template routing to propose component configurations for six simulated workspaces. Edit name, layout and components, render the view over existing fictional data, publish to browser-local storage, reopen saved views, and export an ES module containing configuration. No model inference, arbitrary code execution, production authorization or deployment occurs. Proposed production model generates validated declarative views over tenant-authorized adapters.
