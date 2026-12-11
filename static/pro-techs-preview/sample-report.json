@@ -1,0 +1,38 @@
+{
+  "illustrative": true,
+  "property": "Example Country Club",
+  "acreage": 150,
+  "findings": [
+    {
+      "id": "M1",
+      "observation": "North basin standing water",
+      "action": "Larval sampling",
+      "status": "unverified"
+    },
+    {
+      "id": "M2",
+      "observation": "Temporary wet area",
+      "action": "Inspect drainage and water",
+      "status": "unverified"
+    },
+    {
+      "id": "T1",
+      "observation": "Woodland edge near path",
+      "action": "Tick sampling",
+      "status": "unverified"
+    },
+    {
+      "id": "I1",
+      "observation": "Potential host trees",
+      "action": "Identify species and inspect",
+      "status": "unverified"
+    },
+    {
+      "id": "V1",
+      "observation": "Turf discoloration",
+      "action": "Sample turf and assess irrigation",
+      "status": "unverified"
+    }
+  ],
+  "limitations": "Fictional data; imagery does not establish infestation. Ground verification required."
+}
