@@ -2,37 +2,80 @@
   "illustrative": true,
   "property": "Example Country Club",
   "acreage": 150,
+  "date": "2027-06-18",
   "findings": [
     {
       "id": "M1",
-      "observation": "North basin standing water",
-      "action": "Larval sampling",
-      "status": "unverified"
+      "layer": "water",
+      "title": "North retention basin",
+      "area": "0.38 ac visible water",
+      "priority": "High",
+      "status": "Field-confirmed larvae",
+      "observation": "Persistent shallow margins next to the event lawn; water remained on two visits.",
+      "action": "Assess drainage and source reduction; qualified technician evaluates label-authorized larval control where permitted.",
+      "owner": "Pest technician + facilities",
+      "follow": "Repeat larval sampling; record water persistence."
     },
     {
       "id": "M2",
-      "observation": "Temporary wet area",
-      "action": "Inspect drainage and water",
-      "status": "unverified"
+      "layer": "water",
+      "title": "East maintenance swale",
+      "area": "0.11 ac potential water",
+      "priority": "High",
+      "status": "Inspection required",
+      "observation": "New shallow pooling after rain, behind maintenance access road.",
+      "action": "Ground-check for larvae and blocked drainage; clear obstruction if appropriate.",
+      "owner": "Facilities + pest technician",
+      "follow": "Check after next rainfall."
     },
     {
       "id": "T1",
-      "observation": "Woodland edge near path",
-      "action": "Tick sampling",
-      "status": "unverified"
+      "layer": "tick",
+      "title": "West walking-trail edge",
+      "area": "860 ft priority edge",
+      "priority": "High",
+      "status": "Habitat only",
+      "observation": "Brush and woodland meet a frequently used walking trail.",
+      "action": "Sample for ticks along representative edge; consider vegetation management and targeted licensed treatment if justified.",
+      "owner": "Pest technician + grounds",
+      "follow": "Repeat comparable tick sampling."
     },
     {
       "id": "I1",
-      "observation": "Potential host trees",
-      "action": "Identify species and inspect",
-      "status": "unverified"
+      "layer": "tree",
+      "title": "East boundary host trees",
+      "area": "0.62 ac screening zone",
+      "priority": "Medium",
+      "status": "Host ID pending",
+      "observation": "Cluster of candidate host trees along a property entrance; species and pest presence not confirmed.",
+      "action": "Identify trees on foot, inspect for spotted lanternfly; coordinate appropriate management if confirmed.",
+      "owner": "Pest technician / arborist",
+      "follow": "Track confirmed trees and repeat inspection."
     },
     {
       "id": "V1",
-      "observation": "Turf discoloration",
-      "action": "Sample turf and assess irrigation",
-      "status": "unverified"
+      "layer": "turf",
+      "title": "Fairway 6 stress patch",
+      "area": "0.24 ac anomaly",
+      "priority": "Medium",
+      "status": "Cause undetermined",
+      "observation": "Irregular discolored turf patch compared with prior imagery.",
+      "action": "Sample for grubs or other turf pests; check irrigation, disease and soil before treatment.",
+      "owner": "Superintendent / turf specialist",
+      "follow": "Compare turf recovery and sampling results."
+    },
+    {
+      "id": "D1",
+      "layer": "drain",
+      "title": "South cart-path culvert",
+      "area": "1 drainage asset",
+      "priority": "Medium",
+      "status": "Facilities referral",
+      "observation": "Pooled water visible upstream of a culvert near the cart path.",
+      "action": "Inspect for blockage or grading issues; refer drainage repair rather than assuming pesticide treatment.",
+      "owner": "Facilities",
+      "follow": "Document clearance and check after rain."
     }
   ],
-  "limitations": "Fictional data; imagery does not establish infestation. Ground verification required."
+  "limitations": "All findings, dimensions and field results are fictional; schematic not survey-grade. Aerial anomalies do not establish infestation."
 }
