@@ -63,5 +63,23 @@
       "image": "assets/D1.jpg"
     }
   ],
-  "limitations": "Synthetic examples; no confirmed infestations; independently generated detail views, not measured orthomosaic crops."
+  "limitations": "Synthetic examples; no confirmed infestations; independently generated detail views, not measured orthomosaic crops.",
+  "sensor_examples": [
+    {
+      "id": "TH1",
+      "sensor": "thermal infrared",
+      "image": "assets/thermal.jpg",
+      "finding": "Relative surface-temperature contrast",
+      "action": "Inspect surface conditions, moisture, shade and drainage",
+      "status": "Synthetic illustration; not measured"
+    },
+    {
+      "id": "MS1",
+      "sensor": "multispectral",
+      "image": "assets/multispectral.jpg",
+      "finding": "Vegetation stress candidate",
+      "action": "Inspect turf, irrigation, disease, soil and possible pest activity",
+      "status": "Synthetic illustration; no calculated vegetation index"
+    }
+  ]
 }
