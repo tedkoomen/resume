@@ -28,3 +28,8 @@ The prototype demonstrates client-specific schemas, metrics, inspection categori
 ## Agentic property operations (prototype)
 The client workspace includes a deterministic agent simulator that proposes a field-inspection or specialist-referral task from a selected finding or the highest-priority eligible visible record. Users can approve or reject, add notes, and export a client-specific local decision history. Approved tasks are demo work orders only; no external action or actual AI model is connected. Proposed production functionality requires authenticated tenant isolation, policy and role checks, human approval for interventions, idempotency and auditable integrations.
 - [Agent demo](workspace.html#agent)
+
+## Agent modules and integration roadmap
+Pest intelligence is the first commercial application. Environmental, landscape, infrastructure, maintenance, budget, reporting and portfolio agents are proposed extensions. The demonstration supports client-specific priority thresholds and an authorization mode: human review (default) or a manually triggered internal-task policy. It creates local inspection/referral work orders and records authorization provenance. No connected model, background automation, treatment, spending, dispatch or production API/MCP endpoint is implemented. Future authenticated APIs and MCP tools may expose scoped property records and authorized work-order proposals, subject to validated client permissions and approval boundaries.
+- [Agent catalog and execution trace](index.html#agent-intelligence)
+- [Configure a sample client policy](workspace.html#agent)
