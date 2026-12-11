@@ -1,29 +1,11 @@
-# TerraLayer (provisional working name)
+# TerraLayer
+Concept-stage data and AI automation platform for field-service businesses. Connect customer, contract, asset and field evidence to service workflows, finance and reporting. White-label applications on a shared platform.
 
-Independent provider-neutral property intelligence SaaS concept. Proposed first design partner: Pro Techs. Customers may use their own data capture and field-service providers. No live subscription or production AI.
+## Static investor demo
+- [Homepage](index.html)
+- [Investor overview](investors.html)
+- [Industry applications](business.html)
+Pest control, construction, facilities, landscaping and inspection services use independent fictional static datasets and in-memory workflow state. No API keys, model calls, live data, actual email, accounting, payments or production isolation. Photo-realistic synthetic assets and illustrative markers are not real observations. Termite sample stations have no real station photographs.
 
-## Proposed capabilities
-- Ingest aerial, GIS, field, sensor and maintenance data.
-- Configurable per-client schemas, metrics, dashboards and reports.
-- Human-reviewed spatial anomaly screening and historical comparisons.
-- Evidence-linked inspection tasks, approval policies and audit history.
-- Future authenticated APIs, webhooks and MCP integrations.
-
-## Initial application
-Pest and environmental intelligence, with future grounds, facilities and portfolio workflows.
-
-## Prototype
-- [Interactive product demo](index.html#demo)
-- [Synthetic sample data](example-data.json)
-
-All examples are fictional, unmeasured and not actual property surveys. Agent functionality is deterministic browser-local simulation, with no external actions. The name has not been cleared for commercial use.
-
-## Investor overview
-- [Investor concept](investors.html)
-Proposed database-per-customer architecture (Turso candidate), independently scoped object/search storage, tenant-authorized agent execution, partner-branded distribution and license/usage economics. No production isolation, contracted revenue, fundraising terms or independent demand validation asserted.
-
-## Inspection lab
-[Image and telemetry inspection lab](inspection.html): synthetic telemetry, photorealistic synthetic roof, plumbing, pest and construction images, uploaded image analysis through an optional server-side OpenAI vision integration, local inspection approvals and per-sample-customer history. Requires configured credentials for live mode; no live provider call verified. No production isolation or actual dispatch.
-
-## Platform Studio
-[Interactive workspace](dashboard.html#studio): browser-local customer-scoped agent configuration and deterministic policy runs, schema fields, CSV/JSON ingestion, text document storage, connector configuration, configurable observation views, asset notes and histories, manual photo comparisons with optional independent local AI descriptions, construction milestones and punch lists, supported deterministic data queries, report configuration, usage counters and proposed REST/MCP contracts. No real scheduler, secure database, access control, external connectors, automated change detection, LLM data querying, billing or production BIM integration.
+## Experimental prototype
+[Advanced dashboard](dashboard.html) includes optional unverified browser vision and server-side model integrations, local storage and other experimental workflows. These are separate from the static demo. No production security or external action asserted.
