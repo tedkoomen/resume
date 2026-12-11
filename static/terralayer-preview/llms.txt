@@ -15,3 +15,6 @@ Pest control, construction, maintenance, landscaping and inspection services use
 
 ## AI Application Studio
 [Prompt-to-view demo](application-studio.html) uses deterministic keyword/template routing to propose component configurations for six simulated workspaces. Edit name, layout and components, render the view over existing fictional data, publish to browser-local storage, reopen saved views, and export an ES module containing configuration. No model inference, arbitrary code execution, production authorization or deployment occurs. Proposed production model generates validated declarative views over tenant-authorized adapters.
+
+## Dispatch and technician appointment demo
+[field-service.html](field-service.html): per-provider fictional three-appointment schedules, technician assignment, date/time editing and conflict checks, technician mobile list, recent visit summaries, appointment notes, compressed test photo capture, termite station results and two photo slots per station, scripted summary and explicit completion. Riverside primary appointment updates provider invoice preparation and authorized property service record; other appointments remain provider-local. Actual test images stay in provider local storage and are not transmitted. No live AI, authentication, production privacy or billing.
