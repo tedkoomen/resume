@@ -1,0 +1,17 @@
+# Pro Techs Services — Property Pest Intelligence
+
+Prototype, not a live service offer. Intended service area: Nassau and Suffolk Counties, New York.
+
+## Services
+- Aerial screening for mosquito habitats, tick habitat, invasive insect host plants, turf and canopy anomalies.
+- Ground verification and pest-specific management recommendations.
+- Authorized ground treatment and follow-up monitoring, subject to licensing and scope.
+- Proposed proprietary GIS and AI-assisted analysis are in development.
+- Aerial pesticide dispensing is not currently offered.
+
+## Resources
+- [Service overview](index.html)
+- [Illustrative customer report](sample-report.html)
+- [Structured sample findings](sample-report.json)
+
+All sample findings are fictional. Aerial observations are not confirmed infestations. This prototype is intentionally not indexed.
