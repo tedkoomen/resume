@@ -21,3 +21,6 @@ Pest control, construction, maintenance, landscaping and inspection services use
 
 ## Agent operations
 [Agent Operations](agents.html) illustrates field submission review, sensor anomalies, cross-contractor coordination, billing exceptions and dispatch recommendations. Static scripted examples, not live autonomous execution. Manufacturing and fleet examples are potential extensions only.
+
+## Shareable platform architecture
+[Platform overview](platform.html): three distinct proposed layers, TerraLayer Data (authoritative ontology, tenant-scoped records, evidence, telemetry and retrieval indexes), TerraLayer Intelligence (event-driven monitoring, agents, RAG, vision, analytics, workflows and governed actions), and TerraLayer Applications (industry-specific mobile apps, portals and dashboards). Intelligence runs independently of the presentation layer. Future asset-intensive sectors are explicitly marked as potential applications. Links lead to existing fictional demonstrations.
