@@ -16,6 +16,7 @@ copy.onclick=async()=>{try{await navigator.clipboard.writeText(field.value);copy
 const tabs=all('.tabs button');
 tabs.forEach((b,i)=>b.onclick=()=>{
  tabs.forEach(t=>t.setAttribute('aria-pressed',t===b));
+ $('#examples').href='/ais/services/#'+['lidar','sonar','thermal','multispectral','aerial'][i];
  $('#method').textContent=services[i];$('#desc').textContent=descriptions[i];$('#out').textContent=outputs[i];$('.choice').dataset.i=i;
 });
 tabs[0]?.click();
