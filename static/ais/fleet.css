@@ -1,0 +1,20 @@
+.mast{background:#041e2d;color:white;padding:0 var(--pad)}
+nav [aria-current]{color:var(--accent)}
+.lead,.photos{margin:0 var(--pad)}
+.lead{padding:64px 0 38px}
+.lead h1{margin:18px 0;font-size:clamp(44px,6vw,114px)}
+.lead h1 span{color:var(--ink)}.lead p{max-width:720px;font-size:19px}
+.photos{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.photos a{position:relative;display:flex;align-items:end;isolation:isolate;overflow:hidden;min-height:clamp(330px,29vw,620px);color:white;padding:clamp(24px,2.5vw,54px);background:#082333}
+.photos a:hover{opacity:1}.photos img,.photos a:after{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .5s}
+.photos a:after{content:'';background:linear-gradient(transparent 32%,#021928ed 97%);z-index:-1}
+.photos a:hover img{transform:scale(1.04)}
+.photos strong{color:var(--accent)}.photos span{font-size:16px;font-weight:400}.photos h2{font-size:clamp(26px,2.6vw,60px);margin:9px 0 12px}
+#catalog{padding-top:60px}.filters{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;padding-bottom:28px}
+.filters h2{margin:0;font-size:clamp(30px,3vw,68px)}.filters button{padding:12px 15px;color:var(--ink);border-radius:4px}
+.filters [aria-pressed=true]{color:white;background:#083846}
+#rows article{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:5vw;background:none;border-top:1px solid var(--line);padding:36px 0}
+#rows [hidden]{display:none}#rows p{margin:0}#rows strong,#rows b{display:block;margin-bottom:7px}
+#rows .choice{margin-top:16px}.note{font-size:15px;border-top:1px solid var(--line);padding-top:25px}
+@media(max-width:900px){nav{gap:14px}nav a{font-size:14px}.photos,#rows article{grid-template-columns:1fr}.photos a{min-height:clamp(280px,64vw,400px)}.lead{padding:38px 0 24px}.lead p{font-size:17px}#catalog{padding-top:40px}}
+@media(max-width:760px){.mast header{height:auto;flex-wrap:wrap;padding:16px 0;gap:20px}.mast nav{display:flex;order:3;width:100%;justify-content:space-between;flex-wrap:wrap;gap:12px}.mast nav a[href="/#services"]{display:none}}

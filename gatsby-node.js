@@ -53,6 +53,7 @@ exports.onPreBootstrap = async () => {
 exports.onPostBuild = async ({ graphql }) => {
   const fs = require('fs/promises');
   await fs.cp(path.resolve('static/resume'), path.resolve('public/resume'), { recursive: true });
+  await fs.cp(path.resolve('static/ais'), path.resolve('public/ais'), { recursive: true });
   const result = await graphql(`{ allMarkdownRemark { nodes { frontmatter { path } } } }`);
   if (result.errors) throw new Error('Cannot generate sitemap: ' + JSON.stringify(result.errors));
   const { sitemapXml } = require('./src/utils/seo-data');
