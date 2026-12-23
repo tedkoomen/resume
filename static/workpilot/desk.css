@@ -1,0 +1,58 @@
+* { box-sizing:border-box }
+:root { --ink:#122f2c; --green:#086750; --line:#dce4df; --paper:#f7f9f6 }
+body { margin:0; color:var(--ink); background:var(--paper); font:16px/1.45 system-ui,sans-serif }
+header,.brand,form,summary,.stop,.top { display:flex; align-items:center }
+header { padding:18px 5%; gap:20px; border-bottom:1px solid var(--line); font-size:14px }
+.brand { gap:12px; font-size:21px; font-weight:700; letter-spacing:-1px; text-decoration:none; color:inherit }
+i { width:21px; height:15px; background:#079572; transform:skewY(-23deg); box-shadow:0 5px var(--paper),0 9px var(--green); margin-top:-7px }
+header span { color:#516861 }
+header button { margin-left:auto }
+main { max-width:880px; padding:0 20px; margin:auto }
+#intro { text-align:center; margin:clamp(50px,18vh,200px) auto 28px; color:#576f69 }
+.date { font-size:14px; font-weight:600; color:var(--green) }
+h1 { color:var(--ink); font:normal clamp(36px,6vw,60px)/1.1 Georgia,serif; letter-spacing:-.045em; margin:10px 0 }
+p { margin:8px 0 }
+button { cursor:pointer; color:var(--ink); border:1px solid var(--line); font:500 14px system-ui; border-radius:24px; background:white; padding:10px 14px }
+button:hover { background:#e2f4ec }
+footer { position:sticky; bottom:0; background:var(--paper); padding:12px 0 max(12px,env(safe-area-inset-bottom)) }
+form { background:white; border:1px solid #bacdc5; border-radius:22px; padding:16px; gap:8px; box-shadow:0 6px 22px #153b290b }
+form:focus-within { outline:2px solid #31967a }
+textarea { flex:1; min-width:0; border:none; font:inherit; resize:none; outline:none; color:inherit }
+form button { background:var(--green); color:white; width:44px; height:44px; font-size:24px; padding:0 }
+form button:hover { background:#064634 }
+#ideas { display:flex; flex-wrap:wrap; justify-content:center; gap:8px; margin:14px 0 }
+small { display:block; text-align:center; color:#556e64; font-size:12px }
+.ask { width:fit-content; max-width:90%; margin:28px 0 18px auto; padding:12px 18px; background:#def1e8; border-radius:18px 18px 3px; overflow-wrap:anywhere }
+article { background:white; border:1px solid var(--line); border-radius:20px; margin:16px 0; overflow:hidden }
+.top { justify-content:space-between; padding:20px; gap:8px; flex-wrap:wrap }
+h2 { margin:0; font-size:21px; letter-spacing:-.7px }
+.top span,summary span,.stop span { font-size:13px; color:#50665e }
+details { border-top:1px solid var(--line) }
+summary { cursor:pointer; gap:12px; padding:14px 20px; background:#f0f5f1; list-style:none }
+summary::-webkit-details-marker { display:none }
+summary span { margin-left:auto }
+summary::after { content:'＋' }
+details[open] summary::after { content:'−' }
+.stop { gap:14px; padding:14px 20px; font-size:14px }
+.stop + .stop { border-top:1px solid #edf1ef }
+time { font-variant-numeric:tabular-nums; width:72px; flex:none }
+.stop span { display:block }
+em { font:500 12px system-ui; margin-left:auto; border-radius:12px; padding:4px 9px; background:#edf0f5; color:#485a70; white-space:nowrap }
+.done { color:#12604d; background:#dcf5e9 }
+.active { color:#80510a; background:#fff0cb }
+body.chat #ideas { justify-content:start; flex-wrap:nowrap; overflow:auto; margin:6px 0 }
+body.chat #ideas button { white-space:nowrap }
+@media(max-width:560px) {
+  header { gap:10px; font-size:12px; padding:14px }
+  .brand { font-size:18px }
+  header button { padding:8px; font-size:12px }
+  main { padding:0 12px }
+  #intro { margin-top:12vh }
+  .top,summary,.stop { padding:12px; gap:8px }
+  .stop { font-size:13px }
+  time { width:58px; font-size:12px }
+  em { font-size:11px; padding:3px 6px }
+  form { padding:10px }
+  body.chat textarea { height:46px }
+  body.chat header span { display:none }
+}
