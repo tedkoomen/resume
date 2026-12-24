@@ -1,0 +1,26 @@
+# TerraLayer
+Concept-stage AI-native asset and operations management platform for small and midsized businesses in the physical service economy. Positioning: From physical assets to intelligent action. Register assets and service obligations, observe condition, assess evidence, coordinate a response, execute field work and update asset history and business records. Initial product: field servicing. Expansion: facilities management, sensor monitoring and contractor coordination. The four pillars are asset intelligence, continuous monitoring, operational automation and configurable applications. Proposed platform foundation: versioned business ontology, tenant-specific RAG, governed actions and workflows, and isolated data.
+
+## Static investor demo
+- [Homepage](index.html)
+- [Investor overview](investors.html)
+- [Industry applications](business.html)
+Pest control, construction, maintenance, landscaping and inspection services use fictional datasets and browser-local sample workflow state. Northfield Facilities is the separate property operator view. No API keys, model calls, live data, actual email, accounting, payments or production isolation. Photo-realistic synthetic assets and illustrative markers are not real observations. Termite sample stations have no real station photographs.
+
+## Experimental prototype
+[Advanced dashboard](dashboard.html) includes optional unverified browser vision and server-side model integrations, local storage and other experimental workflows. These are separate from the static demo. No production security or external action asserted.
+
+## Connected property operations
+[Facilities command center](property.html) aggregates all five contractor service lines for fictional Riverside Commerce Center. Scoped sample grants expose completed service records, evidence and provider-approved invoices; operator expense approvals are separate. Two additional properties are static monitoring examples. Browser-local exchange is not real security, external billing or an integration.
+
+## AI Application Studio
+[Prompt-to-view demo](application-studio.html) uses deterministic keyword/template routing to propose component configurations for six simulated workspaces. Edit name, layout and components, render the view over existing fictional data, publish to browser-local storage, reopen saved views, and export an ES module containing configuration. No model inference, arbitrary code execution, production authorization or deployment occurs. Proposed production model generates validated declarative views over tenant-authorized adapters.
+
+## Dispatch and technician appointment demo
+[field-service.html](field-service.html): per-provider fictional three-appointment schedules, technician assignment, date/time editing and conflict checks, technician mobile list, recent visit summaries, appointment notes, compressed test photo capture, termite station results and two photo slots per station, scripted summary and explicit completion. Riverside primary appointment updates provider invoice preparation and authorized property service record; other appointments remain provider-local. Actual test images stay in provider local storage and are not transmitted. No live AI, authentication, production privacy or billing.
+
+## Agent operations
+[Agent Operations](agents.html) illustrates field submission review, sensor anomalies, cross-contractor coordination, billing exceptions and dispatch recommendations. Static scripted examples, not live autonomous execution. Manufacturing and fleet examples are potential extensions only.
+
+## Shareable platform architecture
+[Platform overview](platform.html): three distinct proposed layers, TerraLayer Data (authoritative ontology, tenant-scoped records, evidence, telemetry and retrieval indexes), TerraLayer Intelligence (event-driven monitoring, agents, RAG, vision, analytics, workflows and governed actions), and TerraLayer Applications (industry-specific mobile apps, portals and dashboards). Intelligence runs independently of the presentation layer. Future asset-intensive sectors are explicitly marked as potential applications. Links lead to existing fictional demonstrations.
