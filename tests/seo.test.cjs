@@ -17,6 +17,7 @@ test('sitemap includes standalone resume and every article once, with XML escapi
   const xml = sitemapXml(['/blog/engineering/example', '/blog/engineering/example', '/a?x=1&y=2'])
   assert.ok(xml.includes('<loc>https://www.tedkoomen.com/resume/</loc>'))
   assert.ok(xml.includes('<loc>https://www.tedkoomen.com/irg/</loc>'))
+  assert.ok(xml.includes('<loc>https://www.tedkoomen.com/light-shift/</loc>'))
   assert.equal(xml.match(/engineering\/example/g).length, 1)
   assert.ok(xml.includes('x=1&amp;y=2'))
   assert.ok(!xml.includes('404'))
