@@ -49,3 +49,8 @@ dialog{width:94vw;max-width:480px;padding:22px;max-height:92dvh}
 dialog label{margin:12px 0}.tag{letter-spacing:.03em;gap:8px}.tag:before{width:20px}
 }
 @media(max-width:355px){.actions{grid-template-columns:1fr}.ais header,.ais .mast header{gap:6px}.ais header .outline{padding:10px 8px}.base{font-size:12px}.intro .tag:before{display:none}}
+
+.ais footer{flex-wrap:wrap;gap:24px}
+.ais footer .ownership{color:#d4e5e9;font-size:15px;line-height:1.55;flex:1;max-width:480px;margin:0 auto;text-align:center}
+.ais footer .ownership a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+@media(max-width:760px){.ais footer .ownership{order:3;flex-basis:100%;max-width:none;text-align:left}}
