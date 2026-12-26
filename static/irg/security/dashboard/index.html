@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<base href="/irg/security/dashboard/">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0d0f12">
+<meta name="robots" content="noindex,nofollow">
+<title>Patrol Console Demo | IRG Security</title>
+<link rel="icon" href="/irg/security/favicon.svg">
+<meta name="description" content="Explore IRG Security with simulated drone and ground patrol feeds. Test an alarm and follow the response through incident review.">
+<meta property="og:title" content="Explore the IRG Security dashboard">
+<meta property="og:image" content="https://www.tedkoomen.com/irg/security/dashboard/view1.webp">
+<link rel="stylesheet" href="/irg/security/patrol/style.css">
+<link rel="stylesheet" href="/irg/security/patrol/ops.css">
+<script defer src="/irg/security/patrol/icons.js"></script>
+<script defer src="/irg/security/patrol/app.js"></script>
+<link rel="stylesheet" href="/irg/security/patrol/dispatch.css">
+<script defer src="/irg/security/patrol/inputs.js"></script>
+<script defer src="/irg/security/patrol/dispatch-engine.js"></script>
+<script defer src="/irg/security/patrol/dispatch.js"></script>
+<script defer src="/irg/security/patrol/ops.js"></script>
+<link rel="stylesheet" href="/irg/security/patrol/demo.css">
+<script defer src="/irg/security/patrol/demo.js"></script>
+</head>
+<body>
+<div class="visitor"><div class="frame visitor-inner">
+<a href="/irg/security/" target="_top" class="marketing-link"><img src="/irg/security/favicon.svg" width="22" height="21" alt="">IRG Security</a>
+<span class="demo-note">Interactive demo<span> · All feeds, calls and responses are simulated</span></span>
+<div class="demo-tools"><button id="reset-demo">Reset demo</button><button id="copy-demo" class="when-full">Share dashboard</button><a href="/irg/security/dashboard/" id="full-view" class="when-embedded" target="_top">Full screen</a></div>
+</div></div>
+<dialog id="restart"><h2>Reset this demo?</h2><p>Clear your sample incidents, notes and settings in this tab and return to the original four feeds.</p><div class="row"><button class="secondary" id="cancel-reset">Cancel</button><button class="primary" id="do-reset">Reset</button></div></dialog>
+<div id="console">
+<header><div class="bar frame">
+<a class="logo" href="#feeds" aria-label="Island Robotics Group home"><svg viewBox="0 0 42 36" fill="currentColor"><path d="M0 32 18 2h8L8 32zM13 32 29 5l4 7-12 20zm13 0 9-15 5 8-4 7Z"/></svg>IRG</a>
+<nav id="nav"></nav>
+<div class="tools">
+<button id="demo" class="tag" data-do="demo">Demo</button>
+<span id="clock"></span>
+<button data-do="bell" aria-label="Notifications" id="bell" class="icon"></button>
+<button data-do="account" aria-label="Security account" id="account"><b>JD</b></button>
+</div></div></header>
+<main class="frame">
+<div class="titlebar">
+<div><h1>Harbor Point Logistics</h1><div id="subtitle"></div></div>
+<div id="toolbar"></div>
+</div>
+<div class="workspace">
+<section id="content" aria-label="Property views"></section>
+<aside id="right"><div id="comms" class="panel"></div><div id="recent" class="panel"></div></aside></div>
+<footer><span>Island Robotics Group</span><span>Simulated feeds &amp; voice calls</span></footer>
+</main>
+<div id="mobile"></div>
+</div>
+<div id="signin" hidden></div>
+<div id="pip"></div>
+<div id="toast" role="status"></div>
+<dialog id="modal"></dialog>
+<div class="sr" aria-live="polite" id="announce"></div>
+</body></html>

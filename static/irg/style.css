@@ -95,9 +95,11 @@ footer strong{font-size:20px;letter-spacing:-.035em}
 @media(max-width:380px){nav a:first-child{display:none}}
 @media(prefers-reduced-motion:reduce){.photo img,.button{transition:none}}
 
-.feature.light-shift{border-top:1px solid #c4d9d7;margin-top:clamp(44px,5vw,80px);padding-top:clamp(44px,5vw,80px)}
+.feature+.feature{border-top:1px solid #c4d9d7;margin-top:clamp(44px,5vw,80px);padding-top:clamp(44px,5vw,80px)}
 .light-shift .photo img{object-position:15% 50%;object-fit:contain}
 .light-shift .photo{background:#020314}
 .light-shift .wordmark{font-size:22px;letter-spacing:.01em;text-transform:uppercase}
 .light-shift .wordmark:before{content:"✦";color:#ff1688}
 footer .row{flex-wrap:wrap;gap:20px}
+
+.security .wordmark{font-size:26px;letter-spacing:-.035em}

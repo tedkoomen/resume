@@ -1,0 +1,35 @@
+
+@font-face{font-family:Geist;src:url('/irg/security/geist-latin.woff2') format('woff2');font-weight:100 900;font-display:swap}
+body{font-family:Geist,-apple-system,BlinkMacSystemFont,Arial,sans-serif}
+.visitor{background:#101c2b;border-bottom:1px solid #324356;color:#eaf2fc}
+.visitor-inner,.marketing-link,.demo-tools,.demo-tools a{display:flex;align-items:center}
+.visitor-inner{gap:18px;min-height:47px}
+.marketing-link{gap:7px;font-weight:650;letter-spacing:-.02em}
+.demo-note{font-size:.86rem;color:#bccadb}
+.demo-tools{gap:16px;margin-left:auto}
+.demo-tools :is(button,a){font-size:.875rem;min-height:40px;font-weight:550}
+.demo-tools :is(button,a):hover,.marketing-link:hover{color:var(--a);background:none}
+.demo-tools .when-embedded,.embedded .when-full,.embedded .marketing-link{display:none}
+.embedded .when-embedded{display:flex}
+.demo-tools .when-full,.demo-tools .when-embedded{color:#ff995e}
+#restart p{margin:1rem 0;color:var(--muted)}
+@media(min-width:1221px) and (max-width:1450px){.bar nav{gap:1.05vw}.bar{gap:1.55vw}.bar nav a{font-size:.89rem;gap:5px}}
+@media(max-width:1040px){.demo-note span{display:none}}
+@media(max-width:620px){.demo-note{display:none}.embedded .demo-note{display:block}.demo-tools,.visitor-inner{gap:13px}.demo-tools :is(button,a),.visitor .demo-note{font-size:.82rem}.marketing-link{font-size:.875rem}.marketing-link img{width:18px;height:auto}.visitor-inner{min-height:43px}.titlebar .property{font-size:clamp(1.34rem,6vw,1.8rem)}}
+@media(max-width:405px){.visitor-inner{padding-inline:10px}.demo-tools,.visitor-inner{gap:9px}.demo-tools :is(button,a){font-size:.79rem}.marketing-link{font-size:.82rem;gap:4px}.marketing-link img{display:none}}
+@media(max-width:340px){.demo-tools :is(button,a){font-size:.72rem}.marketing-link{font-size:.74rem}}
+@media print{.visitor{display:none}}
+
+@media(min-width:961px){
+ body[data-page="feeds"] .titlebar{min-height:83px;padding-block:14px}
+ body[data-page="feeds"] .workspace{min-height:clamp(565px,calc(100svh - 258px),1020px)}
+ .visitor .marketing-link img{display:none}
+ .visitor .marketing-link{font-size:.91rem;border-right:1px solid #475667;padding-right:17px}
+ #right .panel{padding:15px 17px}
+ #right .select{margin:13px 0}
+ #right hr{margin:13px 0}
+ #right .row{margin-top:11px}
+ #right .requests{gap:6px;margin-top:8px}
+ #right .request{height:35px}
+ #right .events li{padding:6px 0}
+}
