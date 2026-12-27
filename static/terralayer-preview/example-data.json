@@ -1,0 +1,76 @@
+{
+  "site": "Demonstration campus",
+  "illustrative": true,
+  "findings": [
+    {
+      "id": "M1",
+      "name": "Retention basin",
+      "type": "Environmental",
+      "priority": "High",
+      "image": "M1.jpg",
+      "observation": "Potential standing water; candidate mosquito habitat.",
+      "action": "Verify persistence and sample larvae where appropriate.",
+      "owner": "Qualified pest technician / facilities"
+    },
+    {
+      "id": "M2",
+      "name": "Low-lying field",
+      "type": "Drainage",
+      "priority": "High",
+      "image": "M2.jpg",
+      "observation": "Possible water accumulation following rain.",
+      "action": "Inspect grading and drainage conditions.",
+      "owner": "Facilities / drainage specialist"
+    },
+    {
+      "id": "T1",
+      "name": "Wooded perimeter",
+      "type": "Pest / landscape",
+      "priority": "Medium",
+      "image": "T1.jpg",
+      "observation": "Dense vegetation adjacent to maintained space.",
+      "action": "Assess habitat and ground-sample as appropriate.",
+      "owner": "Grounds / pest technician"
+    },
+    {
+      "id": "V1",
+      "name": "Tree canopy cluster",
+      "type": "Landscape",
+      "priority": "Medium",
+      "image": "V1.jpg",
+      "observation": "Candidate vegetation requiring species identification.",
+      "action": "Verify species and inspect canopy.",
+      "owner": "Arborist"
+    },
+    {
+      "id": "D1",
+      "name": "Stormwater inlet",
+      "type": "Infrastructure",
+      "priority": "Medium",
+      "image": "D1.jpg",
+      "observation": "Possible pooling or debris.",
+      "action": "Inspect inlet and refer maintenance if justified.",
+      "owner": "Facilities"
+    },
+    {
+      "id": "TH1",
+      "name": "Surface temperature contrast",
+      "type": "Thermal",
+      "priority": "Medium",
+      "image": "thermal.jpg",
+      "observation": "Simulated relative temperature contrast; no measurement.",
+      "action": "Investigate shade, surface material and drainage.",
+      "owner": "Qualified specialist"
+    },
+    {
+      "id": "MS1",
+      "name": "Vegetation response",
+      "type": "Multispectral",
+      "priority": "Medium",
+      "image": "multispectral.jpg",
+      "observation": "Simulated vegetation anomaly; no calculated index.",
+      "action": "Assess turf, irrigation, disease, soil and insects.",
+      "owner": "Grounds specialist"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Workpilot · Dispatch desk</title>
+  <link rel="stylesheet" href="desk.css">
+  <script defer src="desk.js"></script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="../terralayer-preview/"><i></i>Workpilot</a>
+    <span>Pro-Techs · Demo</span>
+    <button id="reset" hidden>＋ New chat</button>
+  </header>
+  <main>
+    <section id="intro">
+      <p class="date"></p>
+      <h1>How’s the day looking?</h1>
+      <p>Ask about your technicians, their routes or the stops left today.</p>
+    </section>
+    <div id="history" aria-live="polite"></div>
+    <footer>
+      <form>
+        <textarea aria-label="Ask Workpilot" rows="2" placeholder="Ask Workpilot about today’s stops…" maxlength="400" required></textarea>
+        <button aria-label="Send message" type="submit">↑</button>
+      </form>
+      <div id="ideas"></div>
+      <small>Fictional routes · Local demo with preset queries</small>
+    </footer>
+  </main>
+</body>
+</html>

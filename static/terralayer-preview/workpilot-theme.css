@@ -1,0 +1,53 @@
+/* Shared WorkPilot surfaces, controls and data colors. */
+:root {
+  color-scheme: dark;
+  --bg: #111217;
+  --panel: #1c1e26;
+  --panel2: #252832;
+  --line: #393c46;
+  --text: #f2f4fa;
+  --ink: var(--text);
+  --muted: #b5bdcd;
+  --accent: #ff9d48;
+  --green: #72d99c;
+  --blue: #8dbdff;
+  --soft: #3b2a1e;
+  --info-bg: #1c304b;
+  --ok-bg: #143529;
+  --warn: #ffbc72;
+  --warning-bg: #392b1e;
+}
+html { accent-color:var(--accent); font-variant-numeric:tabular-nums }
+::selection { color:var(--text); background:#304d78 }
+:where(a,button,input,textarea,summary,select):focus-visible { outline:2px solid var(--blue); outline-offset:3px }
+input,textarea,select { color:var(--text); background-color:var(--bg) }
+input::placeholder,textarea::placeholder { color:var(--muted) }
+body .site-header,body .site-footer { background:var(--panel); padding-block:16px; border-color:var(--line) }
+body .site-header .brand { color:var(--text); letter-spacing:-.035em }
+body .brand svg, body .site-header nav a:hover { color:var(--accent) }
+body .site-header nav a:hover { text-decoration:none }
+body .eyebrow { font-size:11px; letter-spacing:.11em }
+body .hero { background:var(--bg) }
+body .button,body .small-button { border-radius:5px }
+body .button:hover,body .small-button:hover { filter:brightness(1.14); border-color:var(--accent) }
+body .biz-side,body .dash-side { background:#171920 }
+body .biz-side nav a.active,body .dash-side nav a.active { box-shadow:inset 3px 0 var(--accent) }
+body .biz-kpi,body .dash-kpi,body .mini-kpis div { background:var(--panel); border-radius:5px }
+:is(.biz-kpi,.dash-kpi,.mini-kpis div):nth-child(4n+1) { --metric:var(--blue) }
+:is(.biz-kpi,.dash-kpi,.mini-kpis div):nth-child(4n+2) { --metric:var(--green) }
+:is(.biz-kpi,.dash-kpi,.mini-kpis div):nth-child(4n+3) { --metric:var(--accent) }
+body .biz-kpi b,body .dash-kpi strong,body .mini-kpis b { color:var(--metric,var(--text)) }
+body .live-dot { background:var(--green) }
+body .panel,body .hero-console,body .app-tile,body .pillars article { border-radius:6px; box-shadow:none }
+body .app-tile:hover { border-color:var(--accent) }
+body .revenue-chart b { background:var(--green) }
+body .revenue-chart { background:repeating-linear-gradient(to top,transparent 0 31px,var(--line) 31px 32px) }
+body .fs-schedule-row:hover,tbody tr:hover { background:var(--panel2) }
+body .section { padding-block:clamp(32px,4vw,56px) }
+@media (max-width:700px) {
+  body .site-header nav { gap:10px 16px; font-size:13px }
+  body .site-header { gap:12px }
+  body .site-header nav,body .site-header { flex-wrap:wrap }
+  body .actions .button { max-width:100%; white-space:normal }
+}
+@media (prefers-reduced-motion:reduce) { html:root { scroll-behavior:auto } }

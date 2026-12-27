@@ -1,0 +1,73 @@
+@import url("../terralayer-preview/workpilot-theme.css");
+* { box-sizing:border-box }
+
+body { margin:0; color:var(--ink); background:var(--bg); font:16px/1.45 system-ui,sans-serif }
+header,.brand,form,summary,.stop,.top { display:flex; align-items:center }
+header { padding:18px 5%; gap:20px; border-bottom:1px solid var(--line); font-size:14px }
+.brand { gap:12px; font-size:21px; font-weight:700; letter-spacing:-1px; text-decoration:none; color:inherit }
+i { width:21px; height:15px; background:var(--accent); transform:skewY(-23deg); box-shadow:0 5px var(--bg),0 9px var(--accent); margin-top:-7px }
+header span { color:var(--muted) }
+header button { margin-left:auto }
+main { max-width:880px; padding:0 20px; margin:auto }
+#intro { text-align:center; margin:clamp(50px,18vh,200px) auto 28px; color:var(--muted) }
+.date { font-size:14px; font-weight:600; color:var(--accent) }
+h1 { color:var(--ink); font:700 clamp(34px,5vw,50px)/1.1 system-ui,sans-serif; letter-spacing:-.045em; margin:10px 0 }
+p { margin:8px 0 }
+button { cursor:pointer; color:var(--ink); border:1px solid var(--line); font:500 14px system-ui; border-radius:6px; background:var(--panel); padding:10px 14px }
+button:hover { background:var(--info-bg) }
+footer { position:sticky; bottom:0; background:var(--bg); padding:12px 0 max(12px,env(safe-area-inset-bottom)) }
+form { background:var(--panel); border:1px solid var(--line); border-radius:6px; padding:16px; gap:8px; box-shadow:0 6px 22px #153b290b }
+form:focus-within { outline:2px solid var(--blue) }
+textarea { flex:1; min-width:0; border:none; font:inherit; resize:none; outline:none; color:inherit }
+form button { background:var(--accent); color:var(--bg); width:44px; height:44px; font-size:24px; padding:0 }
+form button:hover { background:#ffbb78 }
+#ideas { display:flex; flex-wrap:wrap; justify-content:center; gap:8px; margin:14px 0 }
+small { display:block; text-align:center; color:var(--muted); font-size:12px }
+.ask { width:fit-content; max-width:90%; margin:28px 0 18px auto; padding:12px 18px; background:var(--soft); border-radius:6px; overflow-wrap:anywhere }
+article { background:var(--panel); border:1px solid var(--line); border-radius:6px; margin:16px 0; overflow:hidden }
+.top { justify-content:space-between; padding:20px; gap:8px; flex-wrap:wrap }
+h2 { margin:0; font-size:21px; letter-spacing:-.7px }
+.top span,summary span,.stop span { font-size:13px; color:var(--muted) }
+details { border-top:1px solid var(--line) }
+summary { cursor:pointer; gap:12px; padding:14px 20px; background:var(--panel2); list-style:none }
+summary::-webkit-details-marker { display:none }
+summary span { margin-left:auto }
+summary::after { content:'＋' }
+details[open] summary::after { content:'−' }
+.stop { gap:14px; padding:14px 20px; font-size:14px }
+.stop + .stop { border-top:1px solid var(--line) }
+time { font-variant-numeric:tabular-nums; width:72px; flex:none }
+.stop span { display:block }
+em { font:500 12px system-ui; margin-left:auto; border-radius:6px; padding:4px 9px; background:var(--info-bg); color:var(--blue); white-space:nowrap }
+.done { color:var(--green); background:var(--ok-bg) }
+.active { color:var(--warn); background:var(--warning-bg) }
+body.chat #ideas { justify-content:start; flex-wrap:nowrap; overflow:auto; margin:6px 0 }
+body.chat #ideas button { white-space:nowrap }
+@media(max-width:560px) {
+  header { gap:10px; font-size:12px; padding:14px }
+  .brand { font-size:18px }
+  header button { padding:8px; font-size:12px }
+  main { padding:0 12px }
+  #intro { margin-top:12vh }
+  .top,summary,.stop { padding:12px; gap:8px }
+  .stop { font-size:13px }
+  time { width:58px; font-size:12px }
+  em { font-size:11px; padding:3px 6px }
+  form { padding:10px }
+  body.chat textarea { height:46px }
+  body.chat header span { display:none }
+}
+
+header{background:var(--panel)}
+header .brand{color:var(--text)}
+header i{box-shadow:0 5px var(--panel),0 9px var(--accent)}
+.date,.top h2{color:var(--accent)}
+.ask{background:var(--panel2);border-left:3px solid var(--accent)}
+summary span{color:var(--accent)}
+summary:hover,.stop:hover{background:#2c303c}
+.stop time{color:var(--muted)}
+button:hover{border-color:var(--accent)}
+textarea{background:transparent}
+.top{background:#171920}
+#history>p:not(.ask){color:var(--text);font-weight:600}
+@media(max-width:390px){.stop{gap:5px;padding:10px 7px}.stop span{font-size:12px}.stop div{min-width:0;overflow-wrap:anywhere}}
